@@ -1,17 +1,38 @@
 .features {
   &__img {
-  
+    display: block;
+    margin: 0 auto;
   }
 
   &__heading{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    color: #292929;
 
   }
 
   &__description {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    color: #292929;
 
   }
 
   &__price {
-
+    font-family: Inter;
+    font-weight: 700;
+    font-style: normal  ;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    color: #292929;
   }
 }
