@@ -2,9 +2,24 @@
   padding: 96px 20px;
   font-family: Inter;
   font-weight: 400;
-  font-style: Regular;
+  font-style: normal;
   font-size: 16px;
   line-height: 27px;
   letter-spacing: 0px;
 
+  &__paragraph {
+    padding: 40px 0;
+
+    &--bold {
+      font-family: Inter;
+      font-weight: 700;
+      font-style: normal;
+      font-size: 16px;
+      line-height: 140%;
+      letter-spacing: 0px;
+      padding: 16px 0;
+
+      
+    }
+  }
 }
