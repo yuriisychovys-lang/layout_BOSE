@@ -12,6 +12,8 @@
   color: #292929;
 
   &--secondary {
+    padding: 96px 0;
+    padding-bottom: 16px;
     font-family: Inter;
     font-weight: 700;
     font-style: Normal;
@@ -22,5 +24,17 @@
     align-items: center;
 
     color: #292929;
+  }
+
+  &--section {
+    padding: 64px 20px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 32px;
+    line-height: 32px;
+    letter-spacing: -1.5px;
+    text-align: center;
+
   }
 }
