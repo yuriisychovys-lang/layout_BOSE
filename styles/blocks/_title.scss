@@ -11,6 +11,18 @@
 
   color: #292929;
 
+  &--decorated::before {
+    content: url(../../Sound\ waves.svg);
+    
+    display: block;
+
+    width: 48px;
+    height: 58px;
+    margin-bottom: 16px;
+
+    border-radius: 2px;
+  }
+
   &--secondary {
     font-family: Inter;
     font-weight: 700;
