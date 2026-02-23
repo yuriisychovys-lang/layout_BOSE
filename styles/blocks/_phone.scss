@@ -1,0 +1,25 @@
+@use '../utils/mixins' as *;
+
+.phone {
+  &__label {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: #292929;
+    position: absolute;
+    transform: translateX(calc(-100% - 8px));
+  }
+
+  &:not(:hover) &__label {
+    @include visually-hiddenn();
+  }
+
+}
