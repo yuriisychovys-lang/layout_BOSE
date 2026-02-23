@@ -15,13 +15,20 @@
   font-style: normal;
   font-size: 16px;
   margin-bottom: 48px;
+  grid-column: 1 / 2;
+
+  @include for-desktop {
+   
+  }
+
+ 
 
   &--primary {
     border-radius: 40px;
     border-width: 3px;
     border: 3px solid #292929;
-    color: #292929;
-    background-color: #FFFFFF;
+    color: #FFFFFF;
+    background-color: #292929;
     font-family: Inter;
     font-weight: 700;
     font-style: normal;
@@ -34,5 +41,10 @@
       width: 411px;
       height: 56px;
     }
+  }
+
+   &:hover {
+    background-color: #FFFFFF;
+    color: #292929;
   }
 }
