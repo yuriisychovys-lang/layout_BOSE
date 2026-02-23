@@ -1,0 +1,16 @@
+.section {
+  margin-top: 64px;
+  
+  &__title {
+    margin-top: 96px;
+    margin-bottom: 48px;
+  }
+
+  &__article {
+    margin-bottom: 40px;
+  }
+
+  &__features {
+   margin-bottom: 40px;
+  }
+}
