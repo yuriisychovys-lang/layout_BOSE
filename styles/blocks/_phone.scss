@@ -18,7 +18,7 @@
 
     color: #292929;
     position: absolute;
-    transform: translateX(calc(-100% - 8px));
+    transform: translateX(calc(-100% - 8px)) translateY(8px);
   }
 
   &__icon {

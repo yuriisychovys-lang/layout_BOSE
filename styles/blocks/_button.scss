@@ -1,3 +1,5 @@
+@use '../utils/mixins' as *;
+
 .button {
   border: 3px solid #292929;
   border-radius: 40px;
@@ -27,5 +29,10 @@
     line-height: 27px;
     letter-spacing: 0px;
     text-align: center;
+
+    @include for-desktop() {
+      width: 411px;
+      height: 56px;
+    }
   }
 }
