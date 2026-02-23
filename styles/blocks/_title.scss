@@ -1,3 +1,5 @@
+@use '../utils/mixins' as *;
+
 .title {
   font-family: Inter;
   font-weight: 800;
@@ -11,6 +13,11 @@
 
   color: #292929;
 
+  @include for-desktop() {
+    font-size: 48px;
+    letter-spacing: -1.5px;
+  }
+
   &--decorated::before {
     content: url(../../Sound\ waves.svg);
     
@@ -21,6 +28,11 @@
     margin-bottom: 16px;
 
     border-radius: 2px;
+
+    @include for-desktop() {
+      width: 63px;
+      height: 76px;
+    }
   }
 
   &--secondary {
@@ -31,9 +43,14 @@
 
     line-height: 32px;
     letter-spacing: -1.5px;
-    align-items: center;
 
     color: #292929;
+
+    @include for-desktop() {
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -1.5px;
+    }
   }
 
   &--section {
@@ -44,6 +61,12 @@
     line-height: 32px;
     letter-spacing: -1.5px;
     text-align: center;
+
+    @include for-desktop() {
+      font-size: 48px;
+      line-height: 48px;
+      letter-spacing: -1.5px;
+    }
 
   }
 }
